@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Delícias da Mnaty</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+  <style>
+    body, html {
+      background-color: rgb(10, 14, 14);
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .bg {
+      background-image: url('liticia_page-0001 (1).jpg');
+      background-size: contain;   /* mostra a imagem inteira */
+      background-position: center;
+      background-repeat: no-repeat;
+      flex: 1;                    /* ocupa o espaço disponível sem ultrapassar */
+      max-height: 85vh;           /* limita a altura para não cobrir o footer */
+    }
+
+    .footer {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      padding: 20px;
+      background: #fff; /* fundo branco para destacar */
+      background-color: black;
+    }
+
+    .social-icon {
+      font-size: 65px; /* ícones bem grandes */
+      transition: transform 0.3s;
+      
+    }
+
+    .social-icon.instagram {
+      color: #E1306C; /* cor oficial do Instagram */
+    }
+
+    .social-icon.whatsapp {
+      color: #25D366; /* cor oficial do WhatsApp */
+    }
+
+    .social-icon:hover {
+      transform: scale(1.3);
+    }
+  </style>
+</head>
+<body>
+  <div class="bg"></div>
+
+  <div class="footer">
+    <a href="https://www.instagram.com/saboresdanaty2026?igsh=MTV5NmpldDdxYnFhcw==" 
+       class="social-icon instagram" target="_blank">
+      <i class="fab fa-instagram"></i>
+    </a>
+    <a href="https://wa.me/5531991986725" 
+       class="social-icon whatsapp" target="_blank">
+      <i class="fab fa-whatsapp"></i>
+    </a>
+  </div>
+</body>
+</html>
